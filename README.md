@@ -2,10 +2,13 @@
 
 Songs, comedy skits and parody ads for **Verse FM** and **Hardline FM**, the in-universe radio stations in the ORION widget (a fan-made Star Citizen companion). ORION downloads this pack by itself - nobody needs to grab it by hand.
 
-Pack version: 2026-12-09 23:28
+Pack version: 2026-12-09 23:48
 
 ## Songs
 
+- daveyvriezen - Heave-ho Blackhand
+- daveyvriezen - Six Thousand Euros
+- daveyvriezen - Ulfmyr Marches
 - Hull Breach Choir - Hull Breach
 - Hull Breach Choir - Klescher Lullaby
 - Hull Breach Choir - Pyro Burns Tonight
@@ -15,6 +18,7 @@ Pack version: 2026-12-09 23:28
 - Lantern Choir - Pilot's Prayer
 - Lantern Choir - Wings Over Crusader
 - MC Stanton Haul - Cargo Bay Flow
+- MC Stanton Haul - Griefer-Net Disconnected
 - MC Stanton Haul - Insurance Claim
 - MC Stanton Haul - Quantum Drip
 - Neon Relay - Drifting Past Crusader
