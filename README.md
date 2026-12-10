@@ -2,12 +2,14 @@
 
 Songs, comedy skits and parody ads for **Verse FM** and **Hardline FM**, the in-universe radio stations in the ORION widget (a fan-made Star Citizen companion). ORION downloads this pack by itself - nobody needs to grab it by hand.
 
-Pack version: 2026-12-09 23:48
+Pack version: 2026-12-10 00:24
 
 ## Songs
 
 - daveyvriezen - Heave-ho Blackhand
+- daveyvriezen - Rise From the Ashes
 - daveyvriezen - Six Thousand Euros
+- daveyvriezen - The Stronkest Human
 - daveyvriezen - Ulfmyr Marches
 - Hull Breach Choir - Hull Breach
 - Hull Breach Choir - Klescher Lullaby
