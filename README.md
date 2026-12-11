@@ -2,12 +2,15 @@
 
 Songs, comedy skits and parody ads for **Verse FM** and **Hardline FM**, the in-universe radio stations in the ORION widget (a fan-made Star Citizen companion). ORION downloads this pack by itself - nobody needs to grab it by hand.
 
-Pack version: 2026-12-10 00:24
+Pack version: 2026-12-11 02:56
 
 ## Songs
 
+- daveyvriezen - Gentleman in Hell
 - daveyvriezen - Heave-ho Blackhand
+- daveyvriezen - Phantom Accord Forever
 - daveyvriezen - Rise From the Ashes
+- daveyvriezen - Sinners of Stanton
 - daveyvriezen - Six Thousand Euros
 - daveyvriezen - The Stronkest Human
 - daveyvriezen - Ulfmyr Marches
@@ -25,6 +28,7 @@ Pack version: 2026-12-10 00:24
 - MC Stanton Haul - Quantum Drip
 - Neon Relay - Drifting Past Crusader
 - Neon Relay - Jump Point
+- Neon Relay - Neon Over New Babbage
 - Neon Relay - Night Relay
 - Orison Collective - Cloud Cities
 - Orison Collective - Grim Hex After Dark
@@ -36,16 +40,22 @@ Pack version: 2026-12-10 00:24
 - Starlight Radio - Tracks 01 to 37 (plus station breaks and news)
 - The Stanton Haulers - Ganked at Grim Hex
 - The Stanton Haulers - Hauling Laranite Down to Lorville
+- The Stanton Haulers - I Parked My Hull-C on a Building
 - The Stanton Haulers - Jumping Pyro
 - The Stanton Haulers - Mining for a Living
 - The Stanton Haulers - My Caterpillar and Me
 - The Stanton Haulers - My Hull-C and Me
 - The Stanton Haulers - Pyro Run
 - The Stanton Haulers - Quantum Fuel's Gone Up Again
+- The Stanton Haulers - Quiet Hangar at Three Am
+- The Stanton Haulers - Reactor Heart
 - The Stanton Haulers - The Long Haul
+- The Stanton Haulers - The Long Way Round to Pyro
 - The Stanton Haulers - The Pirates Ganked Me at Yela, Lord
 
-Plus 18 comedy skits (a day and a night version of each) and 38 parody ads.
+Plus 28 comedy skits (each one recorded with all four station hosts) and 60 parody ads.
+
+Hosts: Big Rig Rhett (day), Juno Vance (morning), Nova Kade (evening) and Old Man Hargreaves (graveyard shift).
 
 ## Licence
 
